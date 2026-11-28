@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Editores e IDE
+.vscode/
+.idea/
+
+# Configuración privada
+.env
+.streamlit/secrets.toml
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
